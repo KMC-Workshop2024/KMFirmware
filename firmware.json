@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "envelopes": "envelopes/2.0.7/",
  "history": [
   {
@@ -39,15 +39,15 @@
   }
  ],
  "min_app": "2.1.36",
- "modules": 5,
+ "modules": 6,
  "notes": "notes/2.0.7.md",
  "notes_sha256": "38fa71b8d8aec9069dd599fd005285669a9ca4d459f134aeb0b2fed5b8052982",
  "receiver_profiles": [
   "toggle-g1g2",
   "pulse-g9g10"
  ],
- "sha256": "53cdc483ab378766a894395c269d167bb4a2d7efeeb58c6489417d5da3547419",
- "signature": "9ea3bb328ce36a0fa69c37d25b9e2d5f697b9e0ac956be3315ff3b046a9dd4800c079c63659573995cf13400eee9f4fac110654c902de89238b694c794ae6cdb",
+ "sha256": "f9e7f9605aae13eda0f1ffbd6e681255f62e8cb41d72c5b445cf93ca1c41d632",
+ "signature": "d6f01637fe3e527b393b9559d766099f58ff60cb582db3fcc5a3284da0d4e5f654e14d1b48fa092e80261a163c1c03112f64329f119d54e66b76fd20ec219632",
  "size": 754596,
  "url": "https://github.com/KMC-Workshop2024/KMFirmware/releases/download/v2.0.7/KMModule-2.0.7.fw",
  "version": "2.0.7"
