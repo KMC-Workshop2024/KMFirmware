@@ -4,17 +4,17 @@
  "history": [
   {
    "notes": "notes/2.0.9.md",
-   "notes_sha256": "04b0adb8103cb68bf59ff5f634b872f80941e7887a1ed64f55716414507efd92",
+   "notes_sha256": "c3c7e178949ab3c858499248702bb511a8ec8fef6a47fd3c3dc0415b802df3ba",
    "version": "2.0.9"
   },
   {
    "notes": "notes/2.0.8.md",
-   "notes_sha256": "d2add303c4beffbcceb7ef1554df182ae42da9194ce148a6581e4da6fe8e29f9",
+   "notes_sha256": "7c28689eec5659326ec2ac6afbb235b8a49e6b1aa1fed1d96d1338fe91ab4caf",
    "version": "2.0.8"
   },
   {
    "notes": "notes/2.0.7.md",
-   "notes_sha256": "38fa71b8d8aec9069dd599fd005285669a9ca4d459f134aeb0b2fed5b8052982",
+   "notes_sha256": "213353fc854a3c6fd691d74019ad6669eb07b196c6d6fe1c41537ccccb464761",
    "version": "2.0.7"
   },
   {
@@ -51,13 +51,13 @@
  "min_app": "2.1.37",
  "modules": 6,
  "notes": "notes/2.0.9.md",
- "notes_sha256": "04b0adb8103cb68bf59ff5f634b872f80941e7887a1ed64f55716414507efd92",
+ "notes_sha256": "c3c7e178949ab3c858499248702bb511a8ec8fef6a47fd3c3dc0415b802df3ba",
  "receiver_profiles": [
   "toggle-g1g2",
   "pulse-g9g10"
  ],
- "sha256": "e5704a1043408ea81422db6ed6e94e54f2e05664b2be1bb452680e71c68918de",
- "signature": "5662103301f346380ae6b0b327e0e58bef9d9071defaa0749e191db015caef2d6f39c72faace0a0d3222d09e8c8333bd37234293f3927bda97c608de36a0927c",
+ "sha256": "f90f224f6850ca3fb7e906e168e3c6b47066338a53235e34297646d18b0fe011",
+ "signature": "f958bef953610e461e317bffa4f4e6d086f6e2b2ca894605565247a437786e6369483e64968d97a018979feb9df59b4d4f2277d5c28a8f6c2beb5f0656035d65",
  "size": 795204,
  "url": "https://github.com/KMC-Workshop2024/KMFirmware/releases/download/v2.0.9/KMModule-2.0.9.fw",
  "version": "2.0.9"
