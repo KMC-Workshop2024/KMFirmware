@@ -56,8 +56,8 @@
   "toggle-g1g2",
   "pulse-g9g10"
  ],
- "sha256": "bba9129010b99c5048c8d7903129d781f69d16965fbee65c4a566f54b2a4f4df",
- "signature": "6ecdc3f98be68fc6e969c10287be7b67bf8436184d7db6c291b28c44ae84017d448e717eccefd0f5315d6bce7df3138ec89843abb4b0a882171427f40f41e110",
+ "sha256": "7b6d16d356fec22e79066d2d1e0d5a6453010b438d81d8b52225504e38b9a4d3",
+ "signature": "393b2ac727d5438b8821aa920b63cb0d963aebe21f313619a8c063198f2d3b2d2f6bc9d2f0270db7cf98c99b3c9548ca10e3aff70b4c9393caf71d35818eceab",
  "size": 795204,
  "url": "https://github.com/KMC-Workshop2024/KMFirmware/releases/download/v2.0.9/KMModule-2.0.9.fw",
  "version": "2.0.9"
