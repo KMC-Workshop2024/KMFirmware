@@ -1,7 +1,12 @@
 {
  "date": "2026-12-08",
- "envelopes": "envelopes/2.0.18/",
+ "envelopes": "envelopes/2.0.19/",
  "history": [
+  {
+   "notes": "notes/2.0.19.md",
+   "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
+   "version": "2.0.19"
+  },
   {
    "notes": "notes/2.0.18.md",
    "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
@@ -95,15 +100,15 @@
  ],
  "min_app": "2.1.37",
  "modules": 8,
- "notes": "notes/2.0.18.md",
+ "notes": "notes/2.0.19.md",
  "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
  "receiver_profiles": [
   "toggle-g1g2",
   "pulse-g9g10"
  ],
- "sha256": "c20a526fb731dc3041078e0c0620c0aa06f9c614140962735df1bf877e431de3",
- "signature": "96b70e9d36b6376ad26803c01322602393ea8dd69e1ec8675c38e631cfd2c0fc523ae0f0b43f966f6ab233d67a0398a972bf8bda824500df41e63462fe9256d5",
- "size": 757540,
- "url": "https://github.com/KMC-Workshop2024/KMFirmware/releases/download/v2.0.18/KMModule-2.0.18.fw",
- "version": "2.0.18"
+ "sha256": "a1d3aa36990a585a74bc751e4c2d4496e127c8ca22703b0dabc8af7e3d73f818",
+ "signature": "94fd74a5aa7744b4cb5df468947d7690f2ca4327b8a360b06a9ac564b44b64f1119e257ffb1607594a62afa534112d7cced0f531ccc5e504a46d8a9e7969bc85",
+ "size": 757508,
+ "url": "https://github.com/KMC-Workshop2024/KMFirmware/releases/download/v2.0.19/KMModule-2.0.19.fw",
+ "version": "2.0.19"
 }
